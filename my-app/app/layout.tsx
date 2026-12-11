@@ -3,6 +3,7 @@ import { Pixelify_Sans, Plus_Jakarta_Sans } from "next/font/google";
 import "katex/dist/katex.min.css";
 import "./globals.css";
 import { SerwistProvider } from "@/components/pwa/SerwistProvider";
+import { WelcomeSweetAlert } from "@/components/common/WelcomeSweetAlert";
 
 const pixelifySans = Pixelify_Sans({
   variable: "--font-pixelify-sans",
@@ -53,7 +54,10 @@ export default function RootLayout({
       className={`${pixelifySans.variable} ${plusJakartaSans.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-pixel-sky text-[#102542]">
-        <SerwistProvider>{children}</SerwistProvider>
+        <SerwistProvider>
+          <WelcomeSweetAlert />
+          {children}
+        </SerwistProvider>
       </body>
     </html>
   );
