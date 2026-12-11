@@ -84,3 +84,49 @@ body {
 ::-webkit-scrollbar-thumb {
   background: #102542;
 }
+
+/* 8-bit Welcome SweetAlert Animations */
+@keyframes pixelPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.84) translateY(14px);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.03) translateY(-2px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes pixelFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes pixelShimmer {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(255, 209, 102, 0.7), 4px 4px 0px #102542;
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(0, 229, 255, 0.35), 4px 4px 0px #102542;
+  }
+}
+
+.animate-pixel-pop {
+  animation: pixelPop 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-pixel-float {
+  animation: pixelFloat 2.4s ease-in-out infinite;
+}
+
+.animate-pixel-cta {
+  animation: pixelShimmer 1.8s ease-in-out infinite;
+}
