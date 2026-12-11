@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  --sky-blue: #7AD7F0;
+  --sky-deep: #5BC0EB;
+  --deep-navy: #102542;
+  --bright-cyan: #00E5FF;
+  --retro-gold: #FFD166;
+  --pixel-green: #06D6A0;
+  --pixel-coral: #FF5E7E;
+  --cloud-white: #F7FCFF;
+}
+
+@theme inline {
+  --color-sky-blue: #7AD7F0;
+  --color-sky-deep: #5BC0EB;
+  --color-deep-navy: #102542;
+  --color-bright-cyan: #00E5FF;
+  --color-retro-gold: #FFD166;
+  --color-pixel-green: #06D6A0;
+  --color-pixel-coral: #FF5E7E;
+  --font-pixel: var(--font-pixelify-sans);
+  --font-sans: var(--font-plus-jakarta-sans);
+}
+
+html,
+body {
+  background-color: #7AD7F0;
+  color: #102542;
+  font-family: var(--font-plus-jakarta-sans), ui-sans-serif, system-ui, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.font-pixel {
+  font-family: var(--font-pixelify-sans), monospace;
+  letter-spacing: 0.01em;
+}
+
+.font-body {
+  font-family: var(--font-plus-jakarta-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+.pixelated {
+  image-rendering: pixelated;
+}
+
+/* 8-bit RPG pixel sky & subtle cloud grid background */
+.bg-pixel-sky {
+  background-color: #7AD7F0;
+  background-image:
+    radial-gradient(circle at 15% 12%, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0.45) 28px, transparent 29px),
+    radial-gradient(circle at 82% 18%, rgba(255, 255, 255, 0.38) 0%, rgba(255, 255, 255, 0.38) 36px, transparent 37px),
+    linear-gradient(180deg, #5BC0EB 0%, #7AD7F0 55%, #B8EEFA 100%);
+}
+
+.bg-pixel-grid {
+  background-image:
+    linear-gradient(to right, rgba(16, 37, 66, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 37, 66, 0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Hard 8-bit shadow helpers */
+.pixel-shadow {
+  box-shadow: 4px 4px 0px #102542;
+}
+
+.pixel-shadow-sm {
+  box-shadow: 2px 2px 0px #102542;
+}
+
+.pixel-shadow-lg {
+  box-shadow: 6px 6px 0px #102542;
+}
+
+/* Custom scrollbar for retro crispness */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #E2F6FC;
+}
+::-webkit-scrollbar-thumb {
+  background: #102542;
+}
